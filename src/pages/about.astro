@@ -1,181 +1,207 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 
-const skills = [
-  "Python", "C++", "C#", "SQL", "NoSQL", "Java", "JavaScript", "R",
-  "PowerBI", "Tableau", "Excel", "Power Query",
-  "Transformers", "XGBoost", "YOLOv8", "NLP",
-  "Azure", "Docker", "Figma", "Raspberry Pi", "Arduino",
-  "Agile", "Scrum", "ITIL",
-];
-
-const interests = [
-  "Photography", "Mountaineering", "Urban Development", "Philosophy",
-  "Education", "Perfumes", "Running", "Chess", "Guitar",
-];
-
-const competitions = [
-  { title: "ICPC 2021", detail: "Highest Ranking Philippine Team" },
-  { title: "Google HackFest 2023", detail: "Grand Champion" },
-  { title: "P&G Next 8", detail: "Top 8 IT Manager graduates in PH" },
-  { title: "CS Summit 5.0", detail: "1st Runner-up + MDI Novare Award" },
-  { title: "AJSS 52.2", detail: "Invited as top ACET scorer nationwide" },
-];
-
-const leadership = [
-  { org: "Ateneo CODE", role: "Project Head, OrgDev Consultant. Consultancy to 60+ youth orgs nationwide." },
-  { org: "ICPC Manila 2022", role: "Secretariat Head" },
-  { org: "Ateneo Summer Programming Camp", role: "Head Secretariat & Tutor" },
-  { org: "PinoyTech Victoria", role: "Digital Transformation Consultant, Core Team" },
-  { org: "Filipino Community Council of Victoria", role: "Community Volunteer" },
-];
+const credentials = {
+  education: [
+    "B.S. Computer Science (Hons), Minor in Data Science & Analytics — Ateneo de Manila University",
+    "GPA: 3.94/4.0 | Rank 1 | Summa Cum Laude | St. Ignatius Award",
+    "3 full scholarships: Ateneo Full-ride, National DOST-SEI Merit, Director's List (Top 2%)",
+    {
+      text: "Certified Associate in Project Management (CAPM)",
+      href: "https://drive.google.com/file/d/1HbIhRr1YquOchFkRBYYd5ScxyzG_lSZy/preview",
+    },
+    {
+      text: "Microsoft Certified: AZ-900 Azure Fundamentals",
+      href: "https://learn.microsoft.com/en-gb/users/csfromcs/credentials/b7bc6fff0b2b263e",
+    },
+  ],
+  notable: [
+    "Citi Management Trainee Return Offer — Selective leadership pipeline (Fortune 500, 160+ countries); declined to move to Melbourne",
+    "ICPC 2021 — Highest-ranking Philippine team",
+    "Google HackFest 2023 — Grand Champion (built Refind in 2 days)",
+    "P&G Next 8 — Selected as one of the top 8 IT graduates in the Philippines",
+    "University thesis on Transformer-based transit prediction — accepted for oral presentation in Macau",
+  ],
+  community: [
+    "PinoyTech Victoria — Digital Transformation Consultant, Core Team",
+    "Ateneo CODE — Consultancy for 60+ youth organisations nationwide",
+    "ICPC Manila 2022 — Secretariat Head",
+    "Filipino Community Council of Victoria — Volunteer, Driver, Host",
+  ],
+  press: [
+    {
+      text: 'The Philippine Times (Australia) — March 2025: "700 rejections inspired a top graduate to become a Microsoft Software Engineer"',
+      href: "https://www.linkedin.com/posts/csfromcs_microsoft-softwareengineer-techjourney-activity-7311160097613778945-bPo4/",
+    },
+  ],
+};
 ---
 
 <BaseLayout title="About" description="The fuller story.">
   <section class="py-8 md:py-12">
     <!-- Header -->
     <div class="mb-16 reveal">
-      <span class="text-xs font-mono uppercase tracking-widest text-[var(--color-coral)] mb-3 block">Background</span>
+      <span class="text-xs font-mono uppercase tracking-widest text-[var(--color-accent)] mb-3 block">Background</span>
       <h1 class="font-display font-bold text-4xl md:text-6xl tracking-tight mb-4">About</h1>
     </div>
 
-    <!-- Who -->
-    <div class="mb-20 reveal">
+    <!-- Résumé version -->
+    <div class="mb-12 reveal">
       <div class="max-w-2xl space-y-4 text-lg leading-relaxed">
         <p>
-          24-year-old Filipino software engineer living in Melbourne, Australia.
-          Originally from Novaliches, Philippines.
+          I'm Christian Sarabia — a Filipino software engineer based in Melbourne, Australia.
         </p>
         <p class="text-[var(--color-text-secondary)]">
-          I work at <span class="text-[var(--color-coral)] font-medium">Microsoft Azure</span> (L60),
-          scaling cloud infrastructure across 400+ datacenters. Before that, I studied Computer Science at
-          Ateneo de Manila University and interned at Citi.
+          I grew up in Novaliches in the Philippines, went through UP Integrated School, and studied Computer Science at
+          Ateneo de Manila University, where I graduated Summa Cum Laude, Rank 1, with the St. Ignatius Award — the
+          university's highest honour for academics, service, and character. I moved to Melbourne in late-2024 and started
+          at Microsoft.
+        </p>
+        <p class="text-[var(--color-text-secondary)]">
+          Before Melbourne, I had a return offer from Citi — a selective Management Trainee leadership program at a
+          Fortune 500 company operating in 160+ countries. I had a network I'd built over four years, a brand people
+          knew, and trust earned across 60+ organisations I'd consulted for. I turned all of it down to move here.
         </p>
       </div>
     </div>
 
-    <!-- Education -->
-    <div class="mb-20 reveal">
-      <div class="flex items-center gap-3 mb-8">
-        <h2 class="font-display font-semibold text-2xl">Education</h2>
-        <div class="h-px flex-1 bg-[var(--color-border)]"></div>
-      </div>
-      <div class="p-6 rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)]/50">
-        <h3 class="font-display font-semibold text-xl mb-1">Ateneo de Manila University</h3>
-        <p class="text-xs font-mono text-[var(--color-coral)] mb-4">
-          B.S. Computer Science (Hons), Minor in Data Science &middot; 2020&ndash;2024
+    <!-- The turn -->
+    <div class="mb-12 reveal">
+      <div class="max-w-2xl space-y-4 text-lg leading-relaxed">
+        <p class="font-medium text-[var(--color-text-primary)]">
+          That's the résumé version. Here's the real one.
         </p>
-        <div class="grid sm:grid-cols-2 gap-3">
-          <div class="flex gap-2 text-sm text-[var(--color-text-secondary)]">
-            <span class="w-1 h-1 rounded-full bg-[var(--color-coral)] mt-2 shrink-0"></span>
-            <span>GPA: 3.94/4.0 &mdash; Rank 1, Summa Cum Laude</span>
-          </div>
-          <div class="flex gap-2 text-sm text-[var(--color-text-secondary)]">
-            <span class="w-1 h-1 rounded-full bg-[var(--color-coral)] mt-2 shrink-0"></span>
-            <span>St. Ignatius Award &mdash; Most Outstanding Scholar</span>
-          </div>
-          <div class="flex gap-2 text-sm text-[var(--color-text-secondary)]">
-            <span class="w-1 h-1 rounded-full bg-[var(--color-coral)] mt-2 shrink-0"></span>
-            <span>3 Full Scholarships (Ateneo, DOST-SEI, Director's List)</span>
-          </div>
-          <div class="flex gap-2 text-sm text-[var(--color-text-secondary)]">
-            <span class="w-1 h-1 rounded-full bg-[var(--color-coral)] mt-2 shrink-0"></span>
-            <span>CAPM Certified (PMI, Sep 2023)</span>
-          </div>
-        </div>
+        <p class="text-[var(--color-text-secondary)]">
+          So when I arrived in Melbourne, I knew what I'd given up. What I didn't know was that it would take 700 rejections
+          before someone said yes. I applied everywhere — corporate, retail, anything — because sometimes you just have to
+          start somewhere. For seven months I sent applications, attended networking events, volunteered everywhere, and kept hearing
+          no. There was a point where I genuinely felt like none of what I'd built back home mattered here.
+        </p>
+        <p class="text-[var(--color-text-secondary)]">
+          I worked weekends at Kariton, a Filipino-inspired gelato shop, and found a piece of home in it. I found community
+          through <span class="text-[var(--color-amber)] font-medium">PinoyTech Victoria</span>, FCCVI, and UP Alumni Victoria — people who were also starting fresh, who understood what
+          the transition actually felt like. That support didn't just keep me going. It shaped what I want to do with whatever
+          opportunities I eventually get.
+        </p>
+        <p class="text-[var(--color-text-secondary)]">
+          Microsoft came unexpectedly. If you'd told me in high school that I'd work there, I would have said "not possible."
+          But I'm here now — and the 700 rejections are part of why I take the work seriously and why I don't take my position
+          for granted. I could have taken the safer road. I'm glad I didn't.
+        </p>
       </div>
     </div>
 
-    <!-- Competitions -->
-    <div class="mb-20 reveal">
-      <div class="flex items-center gap-3 mb-8">
-        <h2 class="font-display font-semibold text-2xl">Competitions</h2>
-        <div class="h-px flex-1 bg-[var(--color-border)]"></div>
-      </div>
-      <div class="grid gap-3">
-        {competitions.map((c) => (
-          <div class="flex items-start sm:items-center gap-4 py-3 border-b border-[var(--color-border)]">
-            <span class="font-display font-medium text-[var(--color-text-primary)] shrink-0">{c.title}</span>
-            <span class="hidden sm:block h-px flex-1 bg-[var(--color-border)]"></span>
-            <span class="text-sm text-[var(--color-text-secondary)]">{c.detail}</span>
-          </div>
-        ))}
+    <!-- Community -->
+    <div class="mb-12 reveal">
+      <div class="max-w-2xl space-y-4 text-lg leading-relaxed">
+        <p class="text-[var(--color-text-secondary)]">
+          That's why community work isn't a side thing for me.
+          <span class="text-[var(--color-amber)] font-medium">PinoyTech Victoria</span>,
+          mentoring, the Early-in-Career program at Microsoft — these aren't extracurriculars. I know what it's like to feel purposeless
+          when no one is accepting you. If I can shorten that road for someone else, that's the point.
+        </p>
       </div>
     </div>
 
-    <!-- Leadership -->
-    <div class="mb-20 reveal">
-      <div class="flex items-center gap-3 mb-8">
-        <h2 class="font-display font-semibold text-2xl">Leadership & Community</h2>
-        <div class="h-px flex-1 bg-[var(--color-border)]"></div>
-      </div>
-      <div class="space-y-4">
-        {leadership.map((l) => (
-          <div class="flex gap-3">
-            <span class="w-1 h-1 rounded-full bg-[var(--color-coral)] mt-2.5 shrink-0"></span>
-            <div>
-              <span class="font-medium text-[var(--color-text-primary)]">{l.org}</span>
-              <span class="text-[var(--color-text-secondary)]"> &mdash; {l.role}</span>
-            </div>
-          </div>
-        ))}
-      </div>
-    </div>
-
-    <!-- Skills -->
-    <div class="mb-20 reveal">
-      <div class="flex items-center gap-3 mb-8">
-        <h2 class="font-display font-semibold text-2xl">Skills</h2>
-        <div class="h-px flex-1 bg-[var(--color-border)]"></div>
-      </div>
-      <div class="flex flex-wrap gap-2">
-        {skills.map((skill) => (
-          <span class="text-[10px] font-mono uppercase tracking-wider px-2.5 py-1 rounded-md bg-[var(--color-surface-raised)] text-[var(--color-text-tertiary)] border border-[var(--color-border)] hover:border-[var(--color-coral)]/40 hover:text-[var(--color-coral)] transition-all duration-200 cursor-default">
-            {skill}
-          </span>
-        ))}
+    <!-- Character -->
+    <div class="mb-12 reveal">
+      <div class="max-w-2xl space-y-4 text-lg leading-relaxed">
+        <p class="text-[var(--color-text-secondary)]">
+          I care a lot about what I do, and I follow through. I'm at my best when the work matters, when I'm collaborating with
+          people I respect, and when there's room to have fun while doing it. I learn quickly, I love being in service, and I
+          don't take myself so seriously that I can't laugh in the middle of a hard problem.
+        </p>
       </div>
     </div>
 
     <!-- Interests -->
-    <div class="mb-8 reveal">
-      <div class="flex items-center gap-3 mb-6">
-        <h2 class="font-display font-semibold text-2xl">Beyond Code</h2>
+    <div class="mb-20 reveal">
+      <div class="max-w-2xl space-y-4 text-lg leading-relaxed">
+        <p class="text-[var(--color-text-secondary)]">
+          I'm interested in a lot of things — AI, personal finance, running, perfumes, photography, philosophy, urban
+          development. I don't think interests need to justify themselves. Some of them will turn into something. Most of
+          them just make life more interesting.
+        </p>
+      </div>
+    </div>
+
+    <!-- The drawer -->
+    <div class="reveal">
+      <div class="flex items-center gap-3 mb-8">
+        <h2 class="font-display font-semibold text-2xl">The Drawer</h2>
         <div class="h-px flex-1 bg-[var(--color-border)]"></div>
       </div>
-      <div class="flex flex-wrap gap-3">
-        {interests.map((interest) => (
-          <span class="text-sm text-[var(--color-text-secondary)] hover:text-[var(--color-coral)] transition-colors cursor-default">
-            {interest}
-          </span>
-        ))}
+      <p class="text-[var(--color-text-secondary)] text-lg mb-10 max-w-2xl">
+        If you want the full credentials, here's what's in the drawer.
+      </p>
+
+      <!-- Education -->
+      <div class="mb-10">
+        <h3 class="font-display font-medium text-lg mb-4 text-[var(--color-accent)]">Education</h3>
+        <div class="space-y-2">
+          {credentials.education.map((item) => (
+            <div class="flex gap-2.5 text-sm text-[var(--color-text-secondary)]">
+              <span class="w-1 h-1 rounded-full bg-[var(--color-accent)] mt-2 shrink-0"></span>
+              {typeof item === "string" ? (
+                <span>{item}</span>
+              ) : (
+                <a href={item.href} target="_blank" rel="noopener noreferrer" class="underline hover:text-[var(--color-accent)] transition-colors">{item.text}</a>
+              )}
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <!-- Notable -->
+      <div class="mb-10">
+        <h3 class="font-display font-medium text-lg mb-4 text-[var(--color-accent)]">Notable</h3>
+        <div class="space-y-2">
+          {credentials.notable.map((item) => (
+            <div class="flex gap-2.5 text-sm text-[var(--color-text-secondary)]">
+              <span class="w-1 h-1 rounded-full bg-[var(--color-accent)] mt-2 shrink-0"></span>
+              <span>{item}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <!-- Community -->
+      <div class="mb-10">
+        <h3 class="font-display font-medium text-lg mb-4 text-[var(--color-accent)]">Community</h3>
+        <div class="space-y-2">
+          {credentials.community.map((item) => (
+            <div class="flex gap-2.5 text-sm text-[var(--color-text-secondary)]">
+              <span class="w-1 h-1 rounded-full bg-[var(--color-amber)] mt-2 shrink-0"></span>
+              <span>{item}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <!-- Press -->
+      <div class="mb-8">
+        <h3 class="font-display font-medium text-lg mb-4 text-[var(--color-accent)]">Press</h3>
+        <div class="space-y-2">
+          {credentials.press.map((item) => (
+            <div class="flex gap-2.5 text-sm text-[var(--color-text-secondary)]">
+              <span class="w-1 h-1 rounded-full bg-[var(--color-accent)] mt-2 shrink-0"></span>
+              <a href={item.href} target="_blank" rel="noopener noreferrer" class="underline hover:text-[var(--color-accent)] transition-colors">{item.text}</a>
+            </div>
+          ))}
+        </div>
       </div>
     </div>
   </section>
 </BaseLayout>
 
 <style>
-  html.light .p-6 {
-    background-color: rgba(240, 239, 236, 0.5);
-    border-color: var(--color-light-border);
+  html.dark .text-\[var\(--color-text-secondary\)\] {
+    color: var(--color-dark-text-secondary);
   }
-  html.light .h-px {
-    background-color: var(--color-light-border);
+  html.dark .text-\[var\(--color-text-primary\)\] {
+    color: var(--color-dark-text);
   }
-  html.light .border-b {
-    border-color: var(--color-light-border);
-  }
-  html.light span[class*="bg-\\[var\\(--color-surface-raised\\)\\]"] {
-    background-color: var(--color-light-surface-raised);
-    border-color: var(--color-light-border);
-  }
-  html.light span.font-medium {
-    color: var(--color-light-text);
-  }
-  html.light .text-\[var\(--color-text-secondary\)\] {
-    color: var(--color-light-text-secondary);
-  }
-  html.light .text-\[var\(--color-text-primary\)\] {
-    color: var(--color-light-text);
+  html.dark .h-px {
+    background-color: var(--color-dark-border);
   }
 </style>

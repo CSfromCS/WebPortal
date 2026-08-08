@@ -1,4 +1,6 @@
 ---
+import { redirects } from "../data/redirects";
+
 const year = new Date().getFullYear();
 ---
 
@@ -7,26 +9,26 @@ const year = new Date().getFullYear();
     <p>&copy; {year} Christian Sarabia</p>
     <div class="flex items-center gap-4">
       <a
-        href="https://github.com/CSfromCS"
+        href={redirects.github}
         target="_blank"
         rel="noopener noreferrer"
-        class="hover:text-[var(--color-coral)] transition-colors"
+        class="hover:text-[var(--color-accent)] transition-colors"
       >
         GitHub
       </a>
       <span class="text-[var(--color-border)]">/</span>
       <a
-        href="https://linkedin.com/in/PLACEHOLDER"
+        href={redirects.linkedin}
         target="_blank"
         rel="noopener noreferrer"
-        class="hover:text-[var(--color-coral)] transition-colors"
+        class="hover:text-[var(--color-accent)] transition-colors"
       >
         LinkedIn
       </a>
       <span class="text-[var(--color-border)]">/</span>
       <a
         href="mailto:hello@christiansarabia.com"
-        class="hover:text-[var(--color-coral)] transition-colors"
+        class="hover:text-[var(--color-accent)] transition-colors"
       >
         Email
       </a>
@@ -35,8 +37,8 @@ const year = new Date().getFullYear();
 </footer>
 
 <style>
-  html.light footer {
-    border-color: var(--color-light-border);
-    color: var(--color-light-text-tertiary);
+  html.dark footer {
+    border-color: var(--color-dark-border);
+    color: var(--color-dark-text-tertiary);
   }
 </style>
