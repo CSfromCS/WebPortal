@@ -1,4 +1,5 @@
 ---
+import { profile } from "../data/facts";
 import { redirects } from "../data/redirects";
 
 const year = new Date().getFullYear();
@@ -27,7 +28,7 @@ const year = new Date().getFullYear();
       </a>
       <span class="text-[var(--color-border)]">/</span>
       <a
-        href="mailto:cs@christiansarabia.com"
+        href={`mailto:${profile.email}`}
         class="hover:text-[var(--color-accent)] transition-colors"
       >
         Email

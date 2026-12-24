@@ -1,3 +1,61 @@
+// The one file to edit when a fact about you changes.
+// The site's pages, /llms.txt and the WebMCP tools all read it when the site is built.
+// The longer stories on Home, About and Now are still written in src/pages.
+
+export const profile = {
+  name: "Christian Sarabia",
+  tagline: "Software engineer at Microsoft Azure. Filipino in Melbourne.",
+  location: "Melbourne, Australia",
+  // summary, workRights and skills are word for word from the resume PDF.
+  summary:
+    "Software engineer at Microsoft Azure, validating and securing the GPU, compute, and storage hardware behind 400+ datacenters. Works with many teams and stakeholders to get impact delivered. Promoted in one year. Previously worked on identity and access management at Citi and consulted for over 60 youth organisations. Builds and runs personal AI agents outside of work.",
+  workRights: "Holds permanent full working rights in Australia.",
+  skills: {
+    languages: "C#, Python, C++, SQL, Java, JavaScript, R",
+    cloudDataAndAI:
+      "Azure, Docker, NoSQL, LiteLLM, Claude Code, Transformers, XGBoost, Power BI, Tableau",
+  },
+  email: "cs@christiansarabia.com",
+};
+
+export const credentials = {
+  education: [
+    "B.S. Computer Science (Hons), Minor in Data Science & Analytics — Ateneo de Manila University",
+    "GPA: 3.94/4.0 | Rank 1 | Summa Cum Laude | St. Ignatius Award",
+    "3 full scholarships: Ateneo Full-ride and Director's List (Top 2%)",
+    {
+      text: "Certified Associate in Project Management (CAPM), earned 2023",
+      href: "https://drive.google.com/file/d/1HbIhRr1YquOchFkRBYYd5ScxyzG_lSZy/preview",
+    },
+    {
+      text: "Microsoft Certified: AZ-900 Azure Fundamentals",
+      href: "https://learn.microsoft.com/en-gb/users/csfromcs/credentials/b7bc6fff0b2b263e",
+    },
+  ],
+  hardware: [
+    "SONiC, Redfish, network switches, serial consoles (working knowledge)",
+  ],
+  notable: [
+    "Citi Management Trainee Return Offer — Selective leadership pipeline (Fortune 500, 160+ countries)",
+    "ICPC 2021 — Highest-ranking Philippine team",
+    "Google HackFest 2023 — Grand Champion (built Refind in 2 days)",
+    "P&G Next 8 — Selected as one of the top 8 IT graduates in the Philippines",
+    "University thesis on Transformer-based transit prediction — accepted for oral presentation in Macau",
+  ],
+  community: [
+    "PinoyTech Victoria — Digital Transformation Consultant, Core Team",
+    "Ateneo CODE — Consultancy for 60+ youth organisations nationwide",
+    "ICPC Manila 2022 — Secretariat Head",
+    "Filipino Community Council of Victoria — Volunteer, Driver, Host",
+  ],
+  press: [
+    {
+      text: 'The Philippine Times (Australia) — March 2025: "700 rejections inspired a top graduate to become a Microsoft Software Engineer"',
+      href: "https://www.linkedin.com/posts/csfromcs_microsoft-softwareengineer-techjourney-activity-7311160097613778945-bPo4/",
+    },
+  ],
+};
+
 export interface Project {
   id: string;
   title: string;

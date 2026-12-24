@@ -1,6 +1,8 @@
 ---
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
+import WebMCP from "../components/WebMCP.astro";
+import { profile } from "../data/facts";
 import "../styles/global.css";
 
 interface Props {
@@ -9,7 +11,7 @@ interface Props {
   wide?: boolean;
 }
 
-const { title, description = "Software engineer at Microsoft Azure. Filipino in Melbourne.", wide = false } = Astro.props;
+const { title, description = profile.tagline, wide = false } = Astro.props;
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 ---
 
@@ -44,6 +46,8 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
         }
       })();
     </script>
+
+    <WebMCP />
   </head>
   <body class="min-h-screen flex flex-col">
     <Header />

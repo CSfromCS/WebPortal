@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import { profile } from "../data/facts";
 import { redirects } from "../data/redirects";
 ---
 
@@ -64,7 +65,7 @@ import { redirects } from "../data/redirects";
         LinkedIn
       </a>
       <a
-        href="mailto:cs@christiansarabia.com"
+        href={`mailto:${profile.email}`}
         class="group inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-[var(--color-border)] text-sm text-[var(--color-text-secondary)] hover:border-[var(--color-accent)] hover:text-[var(--color-accent)] transition-all duration-300"
       >
         <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
