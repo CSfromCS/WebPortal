@@ -1,12 +1,12 @@
 // The one file to edit when a fact about you changes.
-// The site's pages, /llms.txt and the WebMCP tool all read it when the site is built.
+// The site's pages, /llms.txt and the WebMCP tools all read it when the site is built.
 // The longer stories on Home, About and Now are still written in src/pages.
 
 export const profile = {
   name: "Christian Sarabia",
   tagline: "Software engineer at Microsoft Azure. Filipino in Melbourne.",
   location: "Melbourne, Australia",
-  // summary, workRights and skills are word for word from the resume PDF.
+  // summary, workRights and skills are word for word from the resume.
   summary:
     "Software engineer at Microsoft Azure, validating and securing the GPU, compute, and storage hardware behind 400+ datacenters. Works with many teams and stakeholders to get impact delivered. Promoted in one year. Previously worked on identity and access management at Citi and consulted for over 60 youth organisations. Builds and runs personal AI agents outside of work.",
   workRights: "Holds permanent full working rights in Australia.",
@@ -14,8 +14,121 @@ export const profile = {
     languages: "C#, Python, C++, SQL, Java, JavaScript, R",
     cloudDataAndAI:
       "Azure, Docker, NoSQL, LiteLLM, Claude Code, Transformers, XGBoost, Power BI, Tableau",
+    hardwareAndNetworking: "SONiC, Redfish, network switches, serial consoles (working knowledge)",
+    waysOfWorking: "Project management, stakeholder engagement, Agile, Scrum, ITIL, Figma",
+    interests: "Urban development, gender studies, philosophy, education, photography, mountaineering",
   },
   email: "cs@christiansarabia.com",
+};
+
+// The resume, line by line, for the get_resume tool. Copied from the resume Google Doc,
+// so when the Doc changes, update these lines and the summary and skills above.
+// An assistant has no page limit, so detail that was cut from the one-page resume can go
+// in "more" on any entry, or in a new entry. Only get_resume reads this, not the pages.
+interface ResumeEntry {
+  name: string;
+  role?: string;
+  period: string;
+  points?: string[];
+  more?: string[];
+}
+
+export const resume: Record<string, ResumeEntry[]> = {
+  experience: [
+    {
+      name: "Microsoft Azure",
+      role: "Software Engineer - Full-time",
+      period: "Feb 2025 - Present",
+      points: [
+        "Onboarded a new rack type across many teams and factories, moving validation earlier for faster buildouts worldwide.",
+        "Handled 60+ live incidents as on-call DRI, often under high pressure, impact, and ambiguity.",
+        "Validate and secure hardware for 400+ Azure datacenters, and isolate new devices until fully provisioned.",
+        "Build AI coding workflows with shared context and real test checks, and co-led an Australia-wide workshop.",
+        "Joined as my team's first Melbourne engineer and onboarded the rest. Promoted in one year (usually 1.5 to 2).",
+        "Led Early-in-Career in Melbourne and won an ANZ award for community impact.",
+      ],
+    },
+    {
+      name: "Citi",
+      role: "Enterprise Operations & Technology Summer Analyst - Internship",
+      period: "Jun - Aug 2023",
+      points: [
+        "Independently built a tool that saves analysts 8 hours of work globally every month.",
+        "Analysed automation failures and proposed recommendations for global IAM operations.",
+        "Led local development to move manual work into an AI virtual assistant, Kore.AI.",
+        "Received a return offer for the Management Trainee graduate program.",
+      ],
+    },
+  ],
+  projects: [
+    {
+      name: "Cosine, personal AI agent system",
+      period: "2026 - Present",
+      points: [
+        "Run a self-hosted assistant on an Azure VM, using Telegram, LiteLLM, and Azure OpenAI.",
+        "Connected to smart glasses for an always-on dashboard and a receipt printer for daily briefs.",
+      ],
+    },
+    {
+      name: "PUHRR, offline-first health record app for hospital rounds",
+      period: "2026 - Present",
+      points: [
+        "Built the first versions in React and TypeScript, with encrypted sync between devices.",
+        "Taught a medical professional to develop it, who now co-builds most of its new features.",
+      ],
+    },
+    {
+      name: "Beekeeper, household finance bot",
+      period: "2026 - Present",
+      points: ["Telegram bot that keeps a double-entry ledger with envelope budgets in AUD and PHP."],
+    },
+    {
+      name: "E-Jeepney arrival time prediction, undergraduate thesis",
+      period: "2023 - 2024",
+      points: [
+        "Built 3 Raspberry Pi sensors with two co-authors and collected nine operating days of transport data.",
+        "Trained XGBoost and Transformer models. Accepted for oral presentation in Macau.",
+      ],
+    },
+  ],
+  educationAndCertifications: [
+    {
+      name: "Ateneo de Manila University, B.S. (Hons) Computer Science, Specialisation in Data Science and Analytics",
+      period: "Jun 2024",
+      points: [
+        "Summa Cum Laude, GPA 3.94/4.0, 1st in program at the top-ranking Philippine university.",
+        "St. Ignatius Award for Most Outstanding Scholar. Three scholarships, including Full-ride and Director's (Top 2%).",
+      ],
+    },
+    { name: "Microsoft Certified: Azure Fundamentals (AZ-900)", period: "Jan 2026" },
+    {
+      name: "Certified Associate in Project Management (CAPM), Project Management Institute",
+      period: "Earned Sep 2023",
+    },
+  ],
+  leadershipAndCommunity: [
+    {
+      name: "PinoyTech Victoria, Digital Transformation Consultant, Core Team",
+      period: "Sep 2024 - Present",
+      points: ["Gathered client requirements for mentorship, cybersecurity, and not-for-profit projects."],
+    },
+    {
+      name: "Ateneo CODE, Project Head, Information Process Manager, OrgDev Consultant",
+      period: "Sep 2020 - Jun 2024",
+      points: [
+        "Consulted for over 60 youth organisations nationwide, led project teams, and built internal tools for link shortening and Zoom reservations.",
+      ],
+    },
+    { name: "HackFest 2023 Grand Champion, Google Developer Student Clubs Loyola", period: "Apr 2023" },
+    {
+      name: "P&G Next 8, one of 8 IT graduates selected in the Philippines by Procter & Gamble",
+      period: "Feb 2023",
+    },
+    {
+      name: "Highest-ranking Philippine team, ICPC 2021, Ateneo Programming Varsity",
+      period: "Sep 2020 - Jan 2023",
+    },
+  ],
 };
 
 export const credentials = {
@@ -32,9 +145,7 @@ export const credentials = {
       href: "https://learn.microsoft.com/en-gb/users/csfromcs/credentials/b7bc6fff0b2b263e",
     },
   ],
-  hardware: [
-    "SONiC, Redfish, network switches, serial consoles (working knowledge)",
-  ],
+  hardware: [profile.skills.hardwareAndNetworking],
   notable: [
     "Citi Management Trainee Return Offer — Selective leadership pipeline (Fortune 500, 160+ countries)",
     "ICPC 2021 — Highest-ranking Philippine team",

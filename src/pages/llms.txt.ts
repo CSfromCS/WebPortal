@@ -1,6 +1,6 @@
 // Builds /llms.txt, a plain-text summary of the site for AI tools (see llmstxt.org).
 // It is written once, when the site is built, from the same facts as the pages.
-// The WebMCP tool returns this too, followed by the text of every page.
+// The get_christian_profile tool returns this too, followed by the text of every page.
 import type { APIRoute } from "astro";
 import { getCollection } from "astro:content";
 import { credentials, profile, projects } from "../data/facts";
