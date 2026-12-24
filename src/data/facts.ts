@@ -1,5 +1,5 @@
 // The one file to edit when a fact about you changes.
-// The site's pages, /llms.txt and the WebMCP tools all read it when the site is built.
+// The site's pages, /llms.txt and the WebMCP tool all read it when the site is built.
 // The longer stories on Home, About and Now are still written in src/pages.
 
 export const profile = {
@@ -20,7 +20,7 @@ export const profile = {
 
 export const credentials = {
   education: [
-    "B.S. Computer Science (Hons), Minor in Data Science & Analytics — Ateneo de Manila University",
+    "B.S. Computer Science (Hons), Specialisation in Data Science & Analytics — Ateneo de Manila University",
     "GPA: 3.94/4.0 | Rank 1 | Summa Cum Laude | St. Ignatius Award",
     "3 full scholarships: Ateneo Full-ride and Director's List (Top 2%)",
     {
@@ -78,7 +78,7 @@ export const projects: Project[] = [
     highlights: [
       "Validating and securing hardware SKUs from factories to customers for cloud infrastructure",
       "Delivered a security initiative for secure hardware onboarding \u2014 preventing devices from accessing other devices until fully provisioned",
-      "Promoted in under 1 year \u2014 rare for a graduate hire",
+      "Promoted in one year \u2014 rare for a graduate hire",
       "Also performing PM and team leadership work within role",
     ],
     tags: ["C#", "Azure", "Infrastructure"],

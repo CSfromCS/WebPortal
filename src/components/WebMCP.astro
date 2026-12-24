@@ -1,5 +1,5 @@
 ---
-// WebMCP lets an AI assistant in the visitor's browser call the tools in src/webmcp/tools.ts.
+// WebMCP lets an AI assistant in the visitor's browser call the tool in src/webmcp/tools.ts.
 // Chrome and Edge only switch it on for visitors if the page carries a free origin trial token.
 // Paste each browser's token here. Tokens are tied to this domain and are safe to publish.
 const originTrialTokens: string[] = [];
@@ -10,13 +10,13 @@ const originTrialTokens: string[] = [];
 <script>
   const modelContext = document.modelContext;
 
-  // Browsers without WebMCP stop here and never download the tools.
+  // Browsers without WebMCP stop here and never download the tool.
   if (typeof modelContext?.registerTool === "function") {
     const ready = import("../webmcp/tools").then(({ tools }) =>
       Promise.all(tools.map((tool) => modelContext.registerTool(tool)))
     );
-    // Tell the assistant to wait until both tools are registered.
+    // Tell the assistant to wait until the tool is registered.
     modelContext.waitForToolsUntil?.(ready);
-    ready.catch((error) => console.warn("WebMCP tools were not registered:", error));
+    ready.catch((error) => console.warn("WebMCP tool was not registered:", error));
   }
 </script>

@@ -33,7 +33,7 @@ const items = [
     <div class="reveal-stagger space-y-1">
       {items.map((item) => (
         <div class="group flex items-center gap-4 py-4 px-4 -mx-4 rounded-lg hover:bg-[var(--color-surface-raised)] transition-all duration-200">
-          <span class="text-xl">{item.emoji}</span>
+          <span class="text-xl" aria-hidden="true">{item.emoji}</span>
           <p class="text-lg"><span class="font-medium">{item.label}:</span> {item.text}</p>
         </div>
       ))}

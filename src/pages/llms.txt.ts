@@ -1,5 +1,6 @@
 // Builds /llms.txt, a plain-text summary of the site for AI tools (see llmstxt.org).
 // It is written once, when the site is built, from the same facts as the pages.
+// The WebMCP tool returns this too, followed by the text of every page.
 import type { APIRoute } from "astro";
 import { getCollection } from "astro:content";
 import { credentials, profile, projects } from "../data/facts";
@@ -32,6 +33,10 @@ ${list(projects.map((p) => `${p.title} (${p.role}, ${p.period}): ${p.description
 Education and certifications:
 
 ${list(credentials.education.map((item) => (typeof item === "string" ? item : item.text)))}
+
+Awards and highlights:
+
+${list(credentials.notable)}
 
 ## Pages
 
