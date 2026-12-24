@@ -150,6 +150,33 @@ a {
   transition: color 0.2s ease;
 }
 
+/* Links inside body text. Kept outside Tailwind's layers, because the plain
+   "a" rule above overrides Tailwind's colour and underline classes. */
+.text-link {
+  color: var(--color-accent-dim);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+.text-link::after {
+  content: "\00a0\2197\fe0e";
+  font-size: 0.8em;
+}
+
+.text-link:hover {
+  color: var(--color-amber-dim);
+}
+
+html.dark .text-link {
+  color: #5cc47c;
+}
+
+html.dark .text-link:hover {
+  color: var(--color-amber-bright);
+}
+
 /* ── Selection ── */
 ::selection {
   background-color: var(--color-accent);
