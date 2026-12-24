@@ -15,6 +15,9 @@ const credentials = {
       href: "https://learn.microsoft.com/en-gb/users/csfromcs/credentials/b7bc6fff0b2b263e",
     },
   ],
+  hardware: [
+    "SONiC, Redfish, network switches, serial consoles (working knowledge)",
+  ],
   notable: [
     "Citi Management Trainee Return Offer — Selective leadership pipeline (Fortune 500, 160+ countries)",
     "ICPC 2021 — Highest-ranking Philippine team",
@@ -148,6 +151,19 @@ const credentials = {
               ) : (
                 <a href={item.href} target="_blank" rel="noopener noreferrer" class="underline hover:text-[var(--color-accent)] transition-colors">{item.text}</a>
               )}
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <!-- Hardware and networking -->
+      <div class="mb-10">
+        <h3 class="font-display font-medium text-lg mb-4 text-[var(--color-accent)]">Hardware and networking</h3>
+        <div class="space-y-2">
+          {credentials.hardware.map((item) => (
+            <div class="flex gap-2.5 text-sm text-[var(--color-text-secondary)]">
+              <span class="w-1 h-1 rounded-full bg-[var(--color-accent)] mt-2 shrink-0"></span>
+              <span>{item}</span>
             </div>
           ))}
         </div>
