@@ -26,6 +26,48 @@ export const projects: Project[] = [
     tags: ["C#", "Azure", "Infrastructure"],
   },
   {
+    id: "puhrr",
+    title: "PUHRR: Portable Unofficial Health Record, Really",
+    role: "Personal Project",
+    period: "2026 \u2013 Present",
+    description:
+      "A phone app for medical clerks on hospital rounds. It replaces the spreadsheet used to track around ten patients at a time.",
+    highlights: [
+      "Built together with a doctor in training, who I taught along the way",
+      "Works offline first, so notes never wait on a signal",
+      "Keeps problems, vitals, labs, medications, orders and photos together for each patient",
+      "Turns the day's notes into clean text, ready to paste into the official record",
+    ],
+    tags: ["React", "TypeScript", "PWA", "Offline-first"],
+  },
+  {
+    id: "one-thing",
+    title: "One Thing: a Dashboard for Smart Glasses",
+    role: "Personal Project",
+    period: "Dec 2026",
+    description:
+      "A widget for Even G2 smart glasses that shows what matters today at a glance. No tapping, no app to open.",
+    highlights: [
+      "Shows the day's plan, the next event with a countdown, and the weather",
+      "Changes its own layout, from one box to four, depending on what the day holds",
+      "Built with Claude, which also keeps it up to date",
+    ],
+    tags: ["Even G2", "TypeScript", "Wearables"],
+  },
+  {
+    id: "beekeeper",
+    title: "Beekeeper",
+    role: "Personal Project",
+    period: "2026 \u2013 Present",
+    description:
+      "A Telegram bot that takes care of everyday admin: bookkeeping, reminders and to-do lists.",
+    highlights: [
+      "Log something by sending a message or a photo",
+      "Keeps its books in plain text with hledger, so every entry can be read and checked by a person",
+    ],
+    tags: ["AI Agents", "Telegram", "hledger"],
+  },
+  {
     id: "thesis",
     title:
       "AdMU E-Jeepney Time of Arrival Prediction Using XGBoost and Transformers",
@@ -76,6 +118,7 @@ export const projects: Project[] = [
       "Built the team, developed the idea, and pitched \u2014 all in 2 days",
     ],
     tags: ["Hackathon", "Product Design", "Pitch"],
+    link: "https://github.com/devnamme/refind",
   },
   {
     id: "citi",
