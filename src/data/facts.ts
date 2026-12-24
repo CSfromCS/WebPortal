@@ -15,6 +15,7 @@ export const profile = {
     cloudDataAndAI:
       "Azure, Docker, NoSQL, LiteLLM, Claude Code, Transformers, XGBoost, Power BI, Tableau",
     hardwareAndNetworking: "SONiC, Redfish, network switches, serial consoles (working knowledge)",
+    moreTools: "AWS, Jira, Excel, Power Query",
     waysOfWorking: "Project management, stakeholder engagement, Agile, Scrum, ITIL, Figma",
     interests: "Urban development, gender studies, philosophy, education, photography, mountaineering",
   },
@@ -28,7 +29,7 @@ export const profile = {
 interface ResumeEntry {
   name: string;
   role?: string;
-  period: string;
+  period?: string;
   points?: string[];
   more?: string[];
 }
@@ -47,6 +48,13 @@ export const resume: Record<string, ResumeEntry[]> = {
         "Joined as my team's first Melbourne engineer and onboarded the rest. Promoted in one year (usually 1.5 to 2).",
         "Led Early-in-Career in Melbourne and won an ANZ award for community impact.",
       ],
+      more: [
+        "Added factory checks for network racks, covering device identity, cabling and simulation.",
+        "Added network isolation with a safe rollout, and a network mapping service that rolls back automatically.",
+        "Questioned whether a network link was needed, which let teams remove it.",
+        "Documented 30+ incident investigations and reviewed 36 code changes by 15 engineers.",
+        "Led the hands-on lab at an Australia-wide AI workshop and was invited back.",
+      ],
     },
     {
       name: "Citi",
@@ -58,6 +66,11 @@ export const resume: Record<string, ResumeEntry[]> = {
         "Led local development to move manual work into an AI virtual assistant, Kore.AI.",
         "Received a return offer for the Management Trainee graduate program.",
       ],
+    },
+    {
+      name: "Ria's Filipino Grocery",
+      period: "Mar - Aug 2022",
+      more: ["Ran the shop independently and introduced its point-of-sale system."],
     },
   ],
   projects: [
@@ -99,6 +112,7 @@ export const resume: Record<string, ResumeEntry[]> = {
         "Summa Cum Laude, GPA 3.94/4.0, 1st in program at the top-ranking Philippine university.",
         "St. Ignatius Award for Most Outstanding Scholar. Three scholarships, including Full-ride and Director's (Top 2%).",
       ],
+      more: ["Coursework: AI, natural language processing, information security, business intelligence."],
     },
     { name: "Microsoft Certified: Azure Fundamentals (AZ-900)", period: "Jan 2026" },
     {
@@ -111,6 +125,7 @@ export const resume: Record<string, ResumeEntry[]> = {
       name: "PinoyTech Victoria, Digital Transformation Consultant, Core Team",
       period: "Sep 2024 - Present",
       points: ["Gathered client requirements for mentorship, cybersecurity, and not-for-profit projects."],
+      more: ["Created the logo, branding and publication materials."],
     },
     {
       name: "Ateneo CODE, Project Head, Information Process Manager, OrgDev Consultant",
@@ -128,6 +143,7 @@ export const resume: Record<string, ResumeEntry[]> = {
       name: "Highest-ranking Philippine team, ICPC 2021, Ateneo Programming Varsity",
       period: "Sep 2020 - Jan 2023",
     },
+    { name: "Volunteering: Filipino Community Council of Victoria and Volunteer West" },
   ],
 };
 
